@@ -1,0 +1,21 @@
+{
+  "name": "mcp_pw",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "javascript",
+    "pom"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "JavaScript Playwright POM setup",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1"
+  }
+}
